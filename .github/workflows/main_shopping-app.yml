@@ -56,4 +56,5 @@ jobs:
           app-name: 'shopping-app'
           slot-name: 'Production'
           package: .
+          startup-command: 'npm start'
           publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_48210C69E6434490BD1FDCBB2C568449 }}
