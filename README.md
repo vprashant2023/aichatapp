@@ -18,6 +18,4 @@ The demo responses are generated in the browser. Connect an AI provider in
 
 ## Azure App Service
 
-For a Linux Node.js App Service, set the app's startup command to `npm start`
-in **Settings > Configuration > General settings**, then save and restart the
-app. The deployment workflow builds the app and deploys its source and server.
+The GitHub Actions workflow builds and deploys the app to Azure App Service.
