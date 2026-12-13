@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
 
 const suggestions = [
   { icon: '✦', title: 'Help me brainstorm', prompt: 'Help me brainstorm ideas for a creative project.' },
